@@ -1,0 +1,4 @@
+Taruh foto di folder ini:
+- alya.jpg          -> foto utama Alya
+- foto-1.jpg ... foto-12.jpg -> foto kenangan
+Caption tiap foto diatur di script.js (bagian CONFIG).

@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Stage Clear, Alya!</title>
+  <meta name="description" content="Kenang-kenangan untuk Alya yang sudah menyelesaikan magang. Tinggalkan pesanmu di guestbook!" />
+  <meta property="og:title" content="Stage Clear, Alya! 🎮" />
+  <meta property="og:description" content="Kenang-kenangan magang + guestbook. Tulis pesan buat Alya!" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 7 6' shape-rendering='crispEdges'%3E%3Cpath fill='%23ff4f7b' d='M1 0h2v1h1V0h2v1h1v2H6v1H5v1H4v1H3V5H2V4H1V3H0V1h1z'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Caveat:wght@500;700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Instrument+Serif:ital@0;1&family=Press+Start+2P&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV BAWAH -->
+  <nav class="dock" aria-label="Navigasi">
+    <a href="#top" data-nav="top">Start</a>
+    <a href="#farewell" data-nav="farewell">Farewell</a>
+    <a href="#journey" data-nav="journey">Journey</a>
+    <a href="#lane" data-nav="lane">Memori</a>
+    <a href="#guestbook" data-nav="guestbook" class="cta">Tulis Pesan</a>
+  </nav>
+
+  <!-- 1. HERO — gaya game piksel + foto melayang -->
+  <header class="hero" id="top">
+    <div class="hud" aria-hidden="true">
+      <div><span data-cfg="nameUpper">ALYA</span><b>999999</b></div>
+      <div>WORLD<b data-cfg="world">PKL-1</b></div>
+      <div>LAST DAY<b data-cfg="lastDay">11.12.26</b></div>
+    </div>
+
+    <div class="sky" id="sky" aria-hidden="true"></div>
+    <div class="photo-cloud" id="photoCloud"></div>
+
+    <div class="hero-center">
+      <p class="kicker">— INTERNSHIP COMPLETE —</p>
+      <h1 class="pixel-title">STAGE<br />CLEAR!</h1>
+      <p class="hero-sub">Makasih udah jadi bagian dari tim kami, <span data-cfg="name">Alya</span>!</p>
+      <a href="#farewell" class="press-start">▶ PRESS START</a>
+    </div>
+
+    <div class="hills" id="hills" aria-hidden="true"></div>
+    <div class="ground" aria-hidden="true"></div>
+  </header>
+
+  <!-- 2. FAREWELL — gaya poster -->
+  <section class="farewell" id="farewell">
+    <span class="blob b1" aria-hidden="true"></span>
+    <span class="blob b2" aria-hidden="true"></span>
+
+    <div class="farewell-text reveal">
+      <p class="eyebrow">Selamat menyelesaikan magang di <b data-cfg="company">Nama Kantor</b>! Semoga sukses di langkah berikutnya, <span data-cfg="name">Alya</span>.</p>
+      <h2 class="farewell-title">Farewell<span class="amp">&amp;</span><br />Best Wishes</h2>
+      <div class="rule"></div>
+      <div class="thanks">
+        <h3>Terima kasih</h3>
+        <p>untuk semua kerja keras, ide, dan tawa selama jadi <span class="hl" data-cfg="role">Intern</span> di sini. Kontribusimu bakal selalu kami ingat.</p>
+      </div>
+      <p class="fineprint" data-cfg="message">…</p>
+    </div>
+
+    <figure class="farewell-photo reveal">
+      <img id="alyaPhoto" alt="Foto Alya" />
+      <svg class="badge" viewBox="0 0 120 120" aria-hidden="true">
+        <defs><path id="circ" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0" /></defs>
+        <circle cx="60" cy="60" r="58" fill="#111" />
+        <text><textPath href="#circ" id="badgeText">INTERN ✦ STAGE CLEAR ✦ CLASS OF 2026 ✦</textPath></text>
+        <text x="60" y="70" text-anchor="middle" class="badge-heart">♥</text>
+      </svg>
+    </figure>
+  </section>
+
+  <!-- 3. INTERNSHIP JOURNEY — papan gabus -->
+  <section class="journey" id="journey">
+    <h2 class="script-title reveal">Internship <span class="sel">Journey</span></h2>
+    <p class="section-hint reveal">klik foto buat lihat lebih besar</p>
+
+    <div class="board reveal">
+      <div class="stk stk-thanks">Thank You!</div>
+      <div class="stk stk-kaomoji">(๑˃ᴗ˂)ﻭ</div>
+      <div class="stk stk-stamp"><span class="stamp-num">26</span><span class="stamp-emoji">🌷</span><span class="stamp-txt">Magang</span></div>
+      <div class="cork" id="cork"></div>
+      <div class="stk-strips">
+        <span><span data-cfg="durationLong">Waktu</span> yang singkat,</span>
+        <span>tapi penuh makna &lt;3</span>
+      </div>
+      <div class="stk stk-end">Makasih buat semua ceritanya ★</div>
+    </div>
+  </section>
+
+  <!-- 4. MEMORY LANE — galeri melengkung -->
+  <section class="lane" id="lane">
+    <h2 class="serif-title reveal">Satu magang.<br /><em>Sejuta cerita.</em></h2>
+    <p class="lane-intro reveal">Geser, klik panah, atau tunggu saja. Setiap kartu menyimpan satu momen.</p>
+    <div class="ring-stage" id="ringStage" tabindex="0" aria-label="Galeri memori, gunakan panah kiri/kanan">
+      <div class="ring" id="ring"></div>
+    </div>
+    <div class="ring-ctrl">
+      <button id="prev" aria-label="Sebelumnya">←</button>
+      <div class="ring-bar"><span id="ringProgress"></span></div>
+      <button id="next" aria-label="Berikutnya">→</button>
+    </div>
+  </section>
+
+  <!-- 5. GUESTBOOK — buku catatan + komentar -->
+  <section class="guestbook" id="guestbook">
+    <h2 class="gb-title reveal">Tinggalkan pesan buat <span data-cfg="name">Alya</span> ✍️</h2>
+    <p class="gb-sub reveal">Semua orang bisa nulis. Pesanmu bakal ditempel di halaman kanan.</p>
+
+    <div class="notebook reveal">
+      <div class="rings" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+
+      <div class="page left">
+        <span class="tape-corner" aria-hidden="true"></span>
+        <h3 class="form-title">Tulis pesanmu</h3>
+        <p class="form-hint">Kesan, pesan, doa, atau inside joke juga boleh 😆</p>
+
+        <form id="commentForm" novalidate>
+          <label class="field">
+            <span>Nama</span>
+            <input name="name" maxlength="40" required autocomplete="name" placeholder="nama kamu" />
+          </label>
+          <label class="field">
+            <span>Divisi / peran <em>(opsional)</em></span>
+            <input name="role" maxlength="40" placeholder="mis. Tim Marketing" />
+          </label>
+          <label class="field">
+            <span>Pesan <small class="count" id="count">0/500</small></span>
+            <textarea name="message" maxlength="500" rows="5" required placeholder="Alya, makasih ya…"></textarea>
+          </label>
+
+          <fieldset class="swatches">
+            <legend>Warna kertas</legend>
+            <label><input type="radio" name="color" value="yellow" checked /><span style="--c:#fff1a6"></span></label>
+            <label><input type="radio" name="color" value="pink" /><span style="--c:#ffd3e2"></span></label>
+            <label><input type="radio" name="color" value="blue" /><span style="--c:#cfe8ff"></span></label>
+            <label><input type="radio" name="color" value="green" /><span style="--c:#d6f5c9"></span></label>
+          </fieldset>
+
+          <!-- jebakan bot, jangan dihapus -->
+          <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" />
+
+          <button type="submit" class="btn-pixel" id="submitBtn">KIRIM ♥</button>
+          <p class="form-status" id="formStatus" role="status"></p>
+          <p class="demo-note" id="demoNote" hidden></p>
+        </form>
+      </div>
+
+      <div class="page right">
+        <div class="page-head"><span id="pageDate">PESAN</span><span id="commentCount">0 pesan</span></div>
+        <div class="notes" id="notes" aria-live="polite"></div>
+      </div>
+    </div>
+
+    <p class="gb-quote reveal">pengingat: proses lebih penting daripada kesempurnaan.</p>
+  </section>
+
+  <!-- 6. PENUTUP -->
+  <footer class="finale">
+    <p class="go reveal"><s>GAME OVER</s>?</p>
+    <p class="nope reveal">NOPE. INI CUMA AKHIR DARI SATU LEVEL.</p>
+    <div class="girder" aria-hidden="true"></div>
+    <a href="#top" class="next">NEXT STAGE ▶</a>
+    <p class="wish">Semoga sukses di stage berikutnya, <span data-cfg="name">Alya</span>!</p>
+    <div class="links" id="links"></div>
+    <div class="girder short" aria-hidden="true"></div>
+    <p class="credit">dibuat dengan ♥ oleh teman-teman di <span data-cfg="company">Nama Kantor</span></p>
+    <div class="hills" id="hills2" aria-hidden="true"></div>
+    <div class="ground" aria-hidden="true"></div>
+  </footer>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lb-close" id="lbClose" aria-label="Tutup">×</button>
+    <button class="lb-nav lb-prev" id="lbPrev" aria-label="Foto sebelumnya">‹</button>
+    <figure><img id="lbImg" alt="" /><figcaption id="lbCap"></figcaption></figure>
+    <button class="lb-nav lb-next" id="lbNext" aria-label="Foto berikutnya">›</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

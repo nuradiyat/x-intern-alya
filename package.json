@@ -1,0 +1,8 @@
+{
+  "name": "alya-farewell",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Website farewell + guestbook untuk Alya",
+  "engines": { "node": ">=18" }
+}
